@@ -1,20 +1,20 @@
 {
-  "name": "pytest_spark",
-  "package": "pytest-spark",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_spark — مكتبة pytest_spark للغة APL للغة APL",
-  "description": "مكتبة pytest_spark للغة APL. كلمات عربية للغة APL تلف حزمة pytest_spark.",
-  "entry": "pytest_spark_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-spark"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_spark"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_spark"
+ "name": "pytest_spark",
+ "package": "pytest-spark",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_spark للغة APL",
+ "description": "مكتبة pytest_spark للغة APL. كلمات عربية للغة APL تلف حزمة pytest_spark.",
+ "entry": "pytest_spark_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-spark"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_spark"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_spark"
 }
